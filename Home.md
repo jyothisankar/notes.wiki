@@ -12,3 +12,15 @@ rpm -ql <package name> (#without .s390x extension)
 ## Install an rpm package
 
 rpm -ivh <rpm name>
+
+## Read contents of an rpm file
+
+### Convert the rpm to cpio
+
+rpm2cpio package-file.rpm > package-file.cpio
+
+### Extract the contents
+
+mkdir temp-extract
+cd temp-extract
+cpio -id < ../package-file.cpio

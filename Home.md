@@ -13,6 +13,10 @@ rpm -ql <package name> (#without .s390x extension)
 
 rpm -ivh <rpm name>
 
+## Remove installed rpm package
+
+rpm -e <rpm name> (#without .rpm extension)
+
 ## Read contents of an rpm file
 
 ### Convert the rpm to cpio

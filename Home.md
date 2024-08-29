@@ -1,5 +1,7 @@
 # Talos PoC
 
+## RPM naming convention
+
 ## Create a tar file out of RPMs
 
 tar --exclude="*dd2*" -cvf talos.tar *.rpm

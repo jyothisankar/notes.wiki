@@ -6,16 +6,16 @@ tar --exclude="*dd2*" -cvf talos.tar *.rpm
 
 ## To query the files in an rpm
 
-rpm -ql <package name> (#without .s390x extension)
+rpm -ql package_name (#without .s390x extension)
 
 
 ## Install an rpm package
 
-rpm -ivh <rpm name>
+rpm -ivh rpm_name
 
 ## Remove installed rpm package
 
-rpm -e <rpm name> (#without .rpm extension)
+rpm -e rpm_name (#without .rpm extension)
 
 ## Read contents of an rpm file
 
